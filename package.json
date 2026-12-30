@@ -1,0 +1,17 @@
+{
+  "name": "comrade-meal-ai",
+  "version": "2.2.0",
+  "description": "Comrade Meal AI - Offline Smart Meal Assistant",
+  "main": "index.js",
+  "scripts": {
+    "sync": "npx cap sync",
+    "open": "npx cap open android",
+    "build": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/local-notifications": "^6.0.0"
+  }
+}
